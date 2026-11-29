@@ -1,0 +1,47 @@
+:root {
+	--night: #0a1222;
+	--night-2: #111c33;
+	--ink: #e8edf6;
+	--muted: #9aa7bf;
+	--yellow: #fbd246;
+	--blue: #7fa7e8;
+	--olive: #4d5a32;
+	--line: rgb(255 255 255 / 0.12);
+	--wide: 1120px;
+	--text: 720px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+	margin: 0; background: var(--night); color: var(--ink);
+	font: 400 17px/1.65 'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
+	-webkit-font-smoothing: antialiased;
+}
+a { color: var(--yellow); text-underline-offset: 3px; }
+a:hover { color: #fff; }
+h1, h2, h3 { font-weight: 600; line-height: 1.15; letter-spacing: 0.01em; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 0.8em; }
+h2 .tag { display: block; font-size: 0.8rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--blue); margin-bottom: 0.6em; font-weight: 500; }
+blockquote { margin: 1.6em 0; padding: 0.2em 0 0.2em 1.2em; border-left: 3px solid var(--yellow); font-size: 1.25em; font-style: italic; color: #fff; }
+blockquote p { margin: 0; }
+code, pre { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 0.82em; }
+pre { background: var(--night-2); border: 1px solid var(--line); border-radius: 6px; padding: 1.1em 1.2em; white-space: pre-wrap; line-height: 1.55; }
+:not(pre) > code { background: var(--night-2); padding: 0.1em 0.35em; border-radius: 4px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.95em; margin: 1.2em 0; }
+th, td { text-align: left; padding: 0.55em 0.8em; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--blue); font-weight: 500; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: var(--wide); margin: 0 auto; padding: 0 24px; }
+.prose { max-width: var(--text); }
+.prose h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 0.6em; }
+.prose h2 { margin-top: 2em; }
+.prose li { margin: 0.3em 0; }
+.btn {
+	display: inline-block; padding: 0.75em 1.4em; border-radius: 999px; font-weight: 600; text-decoration: none;
+	letter-spacing: 0.04em; border: 2px solid var(--yellow); color: var(--yellow); transition: all 0.2s;
+}
+.btn:hover { background: var(--yellow); color: var(--night); }
+.btn.solid { background: var(--yellow); color: var(--night); }
+.btn.solid:hover { background: #fff; border-color: #fff; }
+section { padding: 88px 0; }
+section + section { border-top: 1px solid var(--line); }

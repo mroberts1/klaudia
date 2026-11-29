@@ -59,6 +59,7 @@ military version is controlled by the U.S. military and the president; who order
 | [prompts-klavdiia.md](prompts-klavdiia.md) | The text that describes her, word for word, and the rules that kept her consistent. |
 | [prompts-seedance.md](prompts-seedance.md) | Three of STARSHIELD's video prompts (Seedance 2.5), as written, with notes on why they are built that way. |
 | [making-of.md](making-of.md) | How STARSHIELD was made, step by step, including what failed. |
+| [site/](site/) | The source of the website: a Svelte site built from these same files and hosted on Cloudflare Pages. |
 
 The quickest way in is the [Claudia Grok Bot](https://github.com/anabologyco-maker/claudia-bot): an open toolkit in
 which Grok passes your words to Claude, Claude does the production (concept, lyric, board, prompts, edit), and you
