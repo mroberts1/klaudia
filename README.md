@@ -51,6 +51,17 @@ military version is controlled by the U.S. military and the president; who order
    forces](https://apnews.com/article/starshield-starlink-spacex-ukraine-russia-war-c4e78116472c1808f077e078442dde76)."
    *Associated Press*, October 15, 2026.
 
+### Ukraine war updates
+
+4. Ivshina, Olga, and Yaroslava Kiryukhina. "[Russia's own figures show it has lost nearly 500,000 people in Ukraine
+   war](https://www.bbc.com/news/articles/cmx27g533zwyo)." *BBC News*, November 25, 2026.
+5. Mediazona Data Department. "[Leaked Rosstat data reveals 500,000 Russian war dead—and the data is genuine.
+   Accounting for the missing, today's toll stands at around 700,000](https://en.zona.media/article/2026/11/23/rosstat_leaked)."
+   *Mediazona*, November 23, 2026.
+6. "[At least 720,000 Russian soldiers killed in Ukraine by fall 2026, Meduza and Mediazona estimate in new analysis
+   that includes missing troops for the first time](https://meduza.io/en/news/2026/11/23/at-least-720-000-russian-soldiers-killed-in-ukraine-by-fall-2026-meduza-and-mediazona-estimate-in-new-analysis-that-includes-missing-troops-for-the-first-time)."
+   *Meduza*, November 23, 2026.
+
 ## Make your own Klavdiia film
 
 | File | What it is |
