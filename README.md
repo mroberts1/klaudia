@@ -61,6 +61,9 @@ military version is controlled by the U.S. military and the president; who order
 6. "[At least 720,000 Russian soldiers killed in Ukraine by fall 2026, Meduza and Mediazona estimate in new analysis
    that includes missing troops for the first time](https://meduza.io/en/news/2026/11/23/at-least-720-000-russian-soldiers-killed-in-ukraine-by-fall-2026-meduza-and-mediazona-estimate-in-new-analysis-that-includes-missing-troops-for-the-first-time)."
    *Meduza*, November 23, 2026.
+7. United Nations Human Rights Office of the High Commissioner. "[Ukraine: Protection of Civilians in Armed Conflict,
+   September 2026 Update](https://ukraine.un.org/sites/default/files/2026-10/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28September%202026%29_ENG.pdf)."
+   *United Nations Ukraine*, October 2026.
 
 ## Make your own Klavdiia film
 
