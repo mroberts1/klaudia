@@ -14,7 +14,7 @@ black lace-up combat boots; no insignia, no patches, no flags, no lettering. One
 ```
 
 (The first half is Claudia's own identity text from claudia.gallery, which is why it says "Caucasian American": it
-describes the face the models learned from Claudia's films. Keep it as it is; the models hold her face better with it.)
+describes the face the models learned from Claudia's videos. Keep it as it is; the models hold her face better with it.)
 
 ## The rules that kept her the same from shot to shot
 

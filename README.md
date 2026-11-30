@@ -3,9 +3,9 @@
 **Klavdiia is an open character for anyone who wants to make a music video for Ukraine.** She is the Ukrainian
 sister of [Claudia](https://claudia.gallery), @anabology's open character: the same black bob and heavy bangs, but with
 a streak of cornflower blue fading into golden yellow, a small crocheted sunflower in her hair, and a plain olive
-fleece and cargo trousers. Her first film is **STARSHIELD**, a song asking Elon Musk about the satellites over Kyiv.
+fleece and cargo trousers. Her first video is **STARSHIELD**, a song asking Elon Musk about the satellites over Kyiv.
 
-This repository holds what you need to make your own Klavdiia film: her character sheet, the text that describes her
+This repository holds what you need to make your own Klavdiia video: her character sheet, the text that describes her
 to an image or video model, the prompts STARSHIELD was made with, and the story of how it was made.
 
 **▶ Watch STARSHIELD on YouTube: https://youtu.be/sWDuweT7xW0**
@@ -65,7 +65,7 @@ military version is controlled by the U.S. military and the president; who order
    September 2026 Update](https://ukraine.un.org/sites/default/files/2026-10/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28September%202026%29_ENG.pdf)."
    *United Nations Ukraine*, October 2026.
 
-## Make your own Klavdiia film
+## Make your own Klavdiia video
 
 | File | What it is |
 |---|---|
@@ -77,16 +77,16 @@ military version is controlled by the U.S. military and the president; who order
 
 The quickest way in is the [Claudia Grok Bot](https://github.com/anabologyco-maker/claudia-bot): an open toolkit in
 which Grok passes your words to Claude, Claude does the production (concept, lyric, board, prompts, edit), and you
-decide at six checkpoints. Swap Claudia's sheet and identity text for Klavdiia's and it makes her films the same way.
+decide at six checkpoints. Swap Claudia's sheet and identity text for Klavdiia's and it makes her videos the same way.
 You can also use the sheet and the prompts by hand with any image model and Seedance.
 
 ### Keep her herself
 
 - She is an adult, always. Nothing explicit, nothing that sexualises her.
 - One streak only (blue into yellow, on her right), one sunflower (above her left temple). No flags, insignia, patches or
-  lettering on her clothes; the film's type is drawn in code, never by the image model.
+  lettering on her clothes; the video's type is drawn in code, never by the image model.
 - She is serious and resolute in this story, never smiling at drones or tracers.
-- No generated likeness of a real person. Other people in her films are ordinary, unposed Kyiv residents.
+- No generated likeness of a real person. Other people in her videos are ordinary, unposed Kyiv residents.
 - Say it is made with AI: switch on each platform's AI label and name the tools.
 
 ## Credits
@@ -98,5 +98,5 @@ You can also use the sheet and the prompts by hand with any image model and Seed
 
 ## Licence
 
-MIT (see [LICENSE](LICENSE)): use the sheet, the text and the prompts for your own films, including commercial ones.
-The STARSHIELD recording and the film itself are not in this repository and not under this licence.
+MIT (see [LICENSE](LICENSE)): use the sheet, the text and the prompts for your own videos, including commercial ones.
+The STARSHIELD recording and the video itself are not in this repository and not under this licence.

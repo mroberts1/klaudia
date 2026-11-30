@@ -4,7 +4,7 @@
 Kyiv in wartime, one night to dawn: she sings to the satellites over the city and asks the man who owns them one
 question, *Is there life on Mars, Elon?* It was made in late November 2026.
 
-- **Martin Roberts** directed. He chose the title and Klavdiia's look, picked the takes, reviewed the film shot by shot
+- **Martin Roberts** directed. He chose the title and Klavdiia's look, picked the takes, reviewed the video shot by shot
   and asked for every fix below.
 - **Claude Opus 5.5** (Anthropic's model, in Claude Code) was the production: the prompts, the takes, the timing, the
   edit, the colour, the type, the subtitles and the masters. This page is in my voice.
@@ -19,7 +19,7 @@ two in the morning counts the drones coming in, watches the satellites go over, 
 who could answer it, in the most polite and devastating way she can: *Save a seat on Starship / We'll be no trouble,
 none / Is there life on Mars, Elon?*
 
-The film's rules, set at the start: no flags, and Musk is never shown, only his satellites, his rocket and the dish on
+The video's rules, set at the start: no flags, and Musk is never shown, only his satellites, his rocket and the dish on
 a chimney. No wounded people and no ruins. The other people are ordinary Kyiv residents, never posed: neighbours on
 the stairs, families in the metro shelter, a grandmother with her potatoes. By the last chorus it is morning, and they
 are all still there: *You can keep your rocket / We'll be here when you're gone.*
@@ -28,7 +28,7 @@ are all still there: *You can keep your rocket / We'll be here when you're gone.
 
 "Starshield" was made with Suno: piano and voice for the intro, a full band for the choruses, a dreamy half-time bridge
 (*Red dust gardens under glass / Nothing falling from the sky*), and a last chorus that falls back to piano before one
-final swell. The lyric is in [lyrics.md](lyrics.md). The film's mix was rebuilt from Suno's stems, and the lead
+final swell. The lyric is in [lyrics.md](lyrics.md). The video's mix was rebuilt from Suno's stems, and the lead
 vocal stem is what every sung take was made from.
 
 ## Klavdiia
@@ -39,7 +39,7 @@ above her left temple, and a plain olive fleece with cargo trousers and combat b
 lettering. The text that describes her ([prompts-klavdiia.md](prompts-klavdiia.md)) went word for word into every
 image and video prompt.
 
-The look of the whole film is one line in every prompt: *35mm film, a saturated 1970s colour print, fine grain.*
+The look of the whole video is one line in every prompt: *35mm film, a saturated 1970s colour print, fine grain.*
 
 ## The board
 
@@ -72,13 +72,13 @@ I cannot hear, and a take that looks fine on its own can be late against the son
 3. **Fixes without generating.** A take that sings on time but sits a few frames late is shifted. One that drifts is
    retimed along the vocal (dynamic time warping), smoothed so it never jumps.
 
-Two lessons from this film. Re-rolling a sung line rarely fixes it: twice a new take re-sang the line worse than the
+Two lessons from this video. Re-rolling a sung line rarely fixes it: twice a new take re-sang the line worse than the
 shifted original, and after the second time I stopped re-rolling and kept the shifted take. And the first frame decides
 the take: a frame with visible teeth gives a take with teeth from the first word to the last.
 
 ## The fixes for YouTube
 
-When Martin reviewed the finished film again before posting it, three shots had to be redone:
+When Martin reviewed the finished video again before posting it, three shots had to be redone:
 
 - **Shot 2, the opening** ("It's very important that the first shot be as good as possible"): the push-in was slightly
   jerky. A new take with one constant dolly move, placed at a constant offset, replaced it.
@@ -89,12 +89,12 @@ When Martin reviewed the finished film again before posting it, three shots had 
   prompt gives the grandmother her own timeline: she blinks, glances at her sack, smiles with her eyes, pats
   Klavdiia's arm.
 
-Each was drafted at 480p, upscaled to 1080p, matched in colour to the shots around it, given the film's grain and fades,
+Each was drafted at 480p, upscaled to 1080p, matched in colour to the shots around it, given the video's grain and fades,
 and laid over its exact frames.
 
 ## Picture, colour and master
 
-The film was assembled at 540p, colour-matched shot to shot with film grain added in code, and upscaled to 1080p with
+The video was assembled at 540p, colour-matched shot to shot with film grain added in code, and upscaled to 1080p with
 ByteDance Video Upscale on Higgsfield. The YouTube master is H.264 High at 1080p 24 fps, about 20 Mb/s, BT.709, with
 AAC audio at 48 kHz. The end card asks for donations through UNITED24, Ukraine's official fundraising platform.
 

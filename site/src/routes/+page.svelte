@@ -60,7 +60,7 @@
 		<div class="prose">
 			<h2><span class="tag">The character</span>Who is Klavdiia?</h2>
 			<p><strong>Klavdiia is an open character for anyone who wants to make a music video for Ukraine.</strong> She is the Ukrainian sister of <a href="https://claudia.gallery" target="_blank" rel="noopener">Claudia</a>, @anabology's open character: the same black bob and heavy bangs, with a streak of cornflower blue fading into golden yellow, a small crocheted sunflower in her hair, and a plain olive fleece and cargo trousers.</p>
-			<p>Her character sheet, the words that describe her and the prompts her first film was made with are free to use.</p>
+			<p>Her character sheet, the words that describe her and the prompts her first video was made with are free to use.</p>
 			<p><a class="btn" href="/prompts">Her prompts</a> &nbsp; <a class="btn" href="https://raw.githubusercontent.com/mroberts1/klavdiia/main/klavdiia-character-sheet.png" target="_blank" rel="noopener">Full-size sheet</a></p>
 		</div>
 		<a class="sheet" href="https://raw.githubusercontent.com/mroberts1/klavdiia/main/klavdiia-character-sheet.png" target="_blank" rel="noopener">
@@ -93,7 +93,7 @@
 
 <section>
 	<div class="wrap">
-		<h2><span class="tag">Your turn</span>Make your own Klavdiia film</h2>
+		<h2><span class="tag">Your turn</span>Make your own Klavdiia video</h2>
 		<div class="cards">
 			<a class="card" href="https://raw.githubusercontent.com/mroberts1/klavdiia/main/klavdiia-character-sheet.png" target="_blank" rel="noopener">
 				<h3>Character sheet</h3>
@@ -101,7 +101,7 @@
 			</a>
 			<a class="card" href="/prompts">
 				<h3>Her words and prompts</h3>
-				<p>The text that describes her, the rules that kept her the same in every shot, and three of the film's video prompts.</p>
+				<p>The text that describes her, the rules that kept her the same in every shot, and three of STARSHIELD's video prompts.</p>
 			</a>
 			<a class="card" href="/making-of">
 				<h3>How it was made</h3>
@@ -109,7 +109,7 @@
 			</a>
 			<a class="card" href="https://github.com/anabologyco-maker/claudia-bot" target="_blank" rel="noopener">
 				<h3>The Claudia Grok Bot</h3>
-				<p>The open toolkit the film was made with: you decide, Claude produces. Swap in Klavdiia's sheet and text.</p>
+				<p>The open toolkit the video was made with: you decide, Claude produces. Swap in Klavdiia's sheet and text.</p>
 			</a>
 		</div>
 		<div class="prose keep">
