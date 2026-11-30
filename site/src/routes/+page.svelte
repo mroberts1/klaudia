@@ -5,14 +5,6 @@
 
 	const background = md(section(readme, 'Why: the background'));
 	const keep = md((readme.split('### Keep her herself')[1] || '').split('\n## ')[0]);
-	const stills = [
-		['rooftop', 'Kyiv at two a.m., on the roof'],
-		['boarding-pass', 'A boarding pass for Mars'],
-		['metro', 'The metro shelter'],
-		['blankets', 'Pack the kids in silver'],
-		['sunflowers', 'Red dust gardens under glass'],
-		['mars', 'Is there life on Mars, Elon?']
-	];
 	const site = 'https://klavdiia.pages.dev';
 	const description = 'Klavdiia is an open character for music videos for Ukraine. Watch STARSHIELD, and make your own with her character sheet and prompts.';
 </script>
@@ -66,19 +58,6 @@
 		<a class="sheet" href="https://raw.githubusercontent.com/mroberts1/klavdiia/main/klavdiia-character-sheet.png" target="_blank" rel="noopener">
 			<img src="/klavdiia-character-sheet.jpg" alt="Klavdiia's character sheet: her face from five angles, five expressions, and full length from the front, side and back" loading="lazy" />
 		</a>
-	</div>
-</section>
-
-<section class="stills-section">
-	<div class="wrap">
-		<div class="stills">
-			{#each stills as [file, caption]}
-				<figure>
-					<img src="/stills/{file}.jpg" alt={caption} loading="lazy" />
-					<figcaption>{caption}</figcaption>
-				</figure>
-			{/each}
-		</div>
 	</div>
 </section>
 
@@ -136,11 +115,6 @@
 	.donate-band .btn { background: var(--night); border-color: var(--night); color: var(--yellow); }
 	.two { display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px; align-items: center; }
 	.sheet img { border-radius: 6px; box-shadow: 0 20px 60px rgb(0 0 0 / 0.45); }
-	.stills-section { padding-top: 0; border-top: 0 !important; }
-	.stills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-	figure { margin: 0; }
-	figure img { border-radius: 4px; aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
-	figcaption { color: var(--muted); font-size: 0.88rem; margin-top: 6px; font-style: italic; }
 	.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 48px; }
 	.card { display: block; padding: 22px; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); text-decoration: none; background: var(--night-2); transition: border-color 0.2s, transform 0.2s; }
 	.card:hover { border-color: var(--yellow); transform: translateY(-2px); color: var(--ink); }
@@ -150,7 +124,6 @@
 	@media (max-width: 900px) {
 		.two { grid-template-columns: 1fr; }
 		.cards { grid-template-columns: 1fr 1fr; }
-		.stills { grid-template-columns: 1fr 1fr; }
 	}
 	@media (max-width: 560px) { .cards { grid-template-columns: 1fr; } }
 </style>
