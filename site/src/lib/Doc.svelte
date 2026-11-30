@@ -8,7 +8,7 @@
 	<meta name="description" content={description} />
 	<meta property="og:title" content="{title} · КЛАВДІЯ" />
 	<meta property="og:description" content={description} />
-	<meta property="og:image" content="https://klaudia.pages.dev/poster.jpg" />
+	<meta property="og:image" content="https://klavdiia.pages.dev/poster.jpg" />
 </svelte:head>
 
 <article class="wrap prose doc">{@html html}</article>

@@ -5,7 +5,7 @@
 
 	const background = md(section(readme, 'Why: the background'));
 	const keep = md((readme.split('### Keep her herself')[1] || '').split('\n## ')[0]);
-	const site = 'https://klaudia.pages.dev';
+	const site = 'https://klavdiia.pages.dev';
 	const description = 'Klaudia is an open character for music videos for Ukraine. Watch STARSHIELD, and make your own with her character sheet and prompts.';
 </script>
 
