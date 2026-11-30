@@ -34,7 +34,7 @@
 		<h1>STARSHIELD</h1>
 		<p class="line">Is there life on Mars, Elon?</p>
 		<div class="cta">
-			<a class="btn solid" href="#watch">Watch the film</a>
+			<a class="btn solid" href="#watch">Watch video</a>
 			<a class="btn" href="https://u24.gov.ua/" target="_blank" rel="noopener">Donate via UNITED24</a>
 		</div>
 	</div>
