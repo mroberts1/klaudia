@@ -20,7 +20,7 @@
 </svelte:head>
 
 <div class="hero">
-	<img src="/stills/hero-parapet.jpg" alt="Klaudia at the parapet of a Kyiv rooftop at dawn, the Dnipro and the sunrise beyond" />
+	<img src="/stills/dawn.jpg" alt="Klaudia on a Kyiv rooftop at dawn, looking out over the Dnipro" />
 	<div class="wrap hero-text">
 		<p class="kicker">КЛАВДІЯ presents</p>
 		<h1>STARSHIELD</h1>
