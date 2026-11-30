@@ -4,6 +4,9 @@
 	import '@fontsource/jost/600.css';
 	import '../app.css';
 	import { REPO } from '#lib/md.js';
+	// Font Awesome Free by @fontawesome - https://fontawesome.com (icons: CC BY 4.0, https://fontawesome.com/license/free)
+	import { faGithub } from '@fortawesome/free-brands-svg-icons';
+	const [gw, gh, , , gpath] = faGithub.icon;
 	let { children } = $props();
 </script>
 
@@ -15,7 +18,9 @@
 			<a href="/making-of">Making-of</a>
 			<a href="/prompts">Prompts</a>
 			<a href="/lyrics">Lyrics</a>
-			<a href={REPO} target="_blank" rel="noopener">GitHub</a>
+			<a class="gh" href={REPO} target="_blank" rel="noopener" aria-label="GitHub" title="Source on GitHub">
+				<svg viewBox="0 0 {gw} {gh}" aria-hidden="true"><path fill="currentColor" d={gpath} /></svg>
+			</a>
 			<a class="btn solid small" href="https://u24.gov.ua/" target="_blank" rel="noopener">Donate</a>
 		</div>
 	</nav>
@@ -40,6 +45,8 @@
 	.links a:not(.btn) { color: var(--ink); text-decoration: none; font-size: 0.95rem; }
 	.links a:not(.btn):hover { color: var(--yellow); }
 	.small { padding: 0.4em 1.1em; font-size: 0.9rem; }
+	.gh { display: inline-flex; align-items: center; }
+	.gh svg { width: 22px; height: 22px; }
 	footer { border-top: 1px solid var(--line); padding: 48px 0 64px; color: var(--muted); font-size: 0.9rem; }
 	footer .donate { color: var(--ink); font-size: 1.05rem; }
 	footer .pages a { color: var(--ink); text-decoration: none; }
