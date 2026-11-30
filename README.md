@@ -1,7 +1,7 @@
 # КЛАВДІЯ (Klaudia)
 
 **Klaudia is an open character for anyone who wants to make a music video for Ukraine.** She is the Ukrainian
-sister of [Claudia](https://claudia.gallery), @anabology's open character: the same black bob and heavy bangs, but with
+alter ego of [Claudia](https://claudia.gallery), @anabology's open character: the same black bob and heavy bangs, but with
 a streak of cornflower blue fading into golden yellow, a small crocheted sunflower in her hair, and a plain olive
 fleece and cargo trousers. Her first video is **STARSHIELD**, a song asking Elon Musk about the satellites over Kyiv.
 

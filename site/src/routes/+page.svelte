@@ -50,7 +50,7 @@
 	<div class="wrap two">
 		<div class="prose">
 			<h2><span class="tag">The character</span>Who is Klaudia?</h2>
-			<p><strong>Klaudia is an open character for anyone who wants to make a music video for Ukraine.</strong> She is the Ukrainian sister of <a href="https://claudia.gallery" target="_blank" rel="noopener">Claudia</a>, @anabology's open character: the same black bob and heavy bangs, with a streak of cornflower blue fading into golden yellow, a small crocheted sunflower in her hair, and a plain olive fleece and cargo trousers.</p>
+			<p><strong>Klaudia is an open character for anyone who wants to make a music video for Ukraine.</strong> She is the Ukrainian alter ego of <a href="https://claudia.gallery" target="_blank" rel="noopener">Claudia</a>, @anabology's open character: the same black bob and heavy bangs, with a streak of cornflower blue fading into golden yellow, a small crocheted sunflower in her hair, and a plain olive fleece and cargo trousers.</p>
 			<p>Her character sheet, the words that describe her and the prompts her first video was made with are free to use.</p>
 			<p><a class="btn" href="/prompts">Her prompts</a> &nbsp; <a class="btn" href="https://raw.githubusercontent.com/mroberts1/klavdiia/main/klaudia-character-sheet.png" target="_blank" rel="noopener">Full-size sheet</a></p>
 		</div>

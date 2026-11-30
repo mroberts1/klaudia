@@ -1,6 +1,6 @@
 # How STARSHIELD was made
 
-**STARSHIELD** is a 3:59 music video starring Klaudia, the Ukrainian sister of Claudia, @anabology's open character.
+**STARSHIELD** is a 3:59 music video starring Klaudia, the Ukrainian alter ego of Claudia, @anabology's open character.
 Kyiv in wartime, one night to dawn: she sings to the satellites over the city and asks the man who owns them one
 question, *Is there life on Mars, Elon?* It was made in late November 2026.
 
