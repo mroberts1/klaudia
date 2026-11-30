@@ -5,10 +5,10 @@ const REPO = 'https://github.com/mroberts1/klavdiia';
 // Links between the repo's files become links between the site's pages.
 const LINKS = {
 	'making-of.md': '/making-of',
-	'prompts-klavdiia.md': '/prompts#klavdiia',
+	'prompts-klaudia.md': '/prompts#klaudia',
 	'prompts-seedance.md': '/prompts#seedance',
 	'lyrics.md': '/lyrics',
-	'klavdiia-character-sheet.png': 'https://raw.githubusercontent.com/mroberts1/klavdiia/main/klavdiia-character-sheet.png',
+	'klaudia-character-sheet.png': 'https://raw.githubusercontent.com/mroberts1/klavdiia/main/klaudia-character-sheet.png',
 	LICENSE: `${REPO}/blob/main/LICENSE`
 };
 

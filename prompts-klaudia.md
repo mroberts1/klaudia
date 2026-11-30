@@ -1,16 +1,16 @@
-# Klavdiia: the words that describe her
+# Klaudia: the words that describe her
 
 Put this text, word for word, into every image and video prompt in which she appears, together with
-[the character sheet](klavdiia-character-sheet.png) as the reference image. Change only what she is wearing if
+[the character sheet](klaudia-character-sheet.png) as the reference image. Change only what she is wearing if
 your story needs it.
 
 ```
-Klavdiia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong
+Klaudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong
 jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one narrow
 streak through the bangs on her right side, light cornflower blue blending into golden-blonde yellow toward the tips,
 a small hand-crocheted yellow sunflower brooch pinned in her hair above her left temple, wearing a plain dark
 olive-green military-style crew-neck fleece sweatshirt worn loose, dark olive cargo trousers with side pockets and
-black lace-up combat boots; no insignia, no patches, no flags, no lettering. One Klavdiia only.
+black lace-up combat boots; no insignia, no patches, no flags, no lettering. One Klaudia only.
 ```
 
 (The first half is Claudia's own identity text from claudia.gallery, which is why it says "Caucasian American": it
@@ -22,7 +22,7 @@ describes the face the models learned from Claudia's videos. Keep it as it is; t
   layout and plain background are not used." Otherwise models copy the grey backdrop or the grid.
 - **The streak and the sunflower are on opposite sides.** Streak on her right, sunflower above her left temple. When
   she turns, a model may move the sunflower to the streak side or add a second one; check every frame.
-- **One of her.** End the description with "One Klavdiia only."
+- **One of her.** End the description with "One Klaudia only."
 - **Her mood.** Serious, grave, resolute. Smiles only in her eyes, and only where the story is warm (the grandmother
   scene). Never smiling at drones, tracers or the sky.
 - **First frames decide the take.** A video model keeps the first frame's mouth, light and framing. If the first frame

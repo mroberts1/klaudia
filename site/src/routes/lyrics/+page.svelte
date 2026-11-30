@@ -4,4 +4,4 @@
 	import Doc from '#lib/Doc.svelte';
 </script>
 
-<Doc html={md(text)} title="STARSHIELD: the lyric" description="The lyric of STARSHIELD, Klavdiia's first song." />
+<Doc html={md(text)} title="STARSHIELD: the lyric" description="The lyric of STARSHIELD, Klaudia's first song." />
