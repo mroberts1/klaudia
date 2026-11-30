@@ -14,9 +14,7 @@ to an image or video model, the prompts STARSHIELD was made with, and the story 
 
 ## STARSHIELD
 
-A 3:59 music video. Kyiv, wartime: a night of drones and searchlights, neighbours on the rooftops, a grandmother with a
-sack of potatoes, and a woman with a boarding pass for Mars. Then the dawn comes up over the river, and they are all
-still here. Her question runs through every chorus: *Is there life on Mars, Elon?*
+A 3:59 music video. Her question runs through every chorus: *Is there life on Mars, Elon?*
 
 - Watch: [YouTube](https://youtu.be/sWDuweT7xW0)
 - Donate: [UNITED24](https://u24.gov.ua/), the official fundraising platform of Ukraine

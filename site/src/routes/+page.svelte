@@ -36,7 +36,6 @@
 	<div class="wrap">
 		<YouTube id="sWDuweT7xW0" title="STARSHIELD (КЛАВДІЯ)" poster="/poster.jpg" />
 		<p class="meta">STARSHIELD · 3:59 · English and Ukrainian subtitles (CC in the player) · <a href="https://youtu.be/sWDuweT7xW0" target="_blank" rel="noopener">Open on YouTube</a></p>
-		<p class="synopsis">Kyiv, wartime. A night of drones and searchlights, neighbours on the rooftops, a grandmother with a sack of potatoes, and a woman with a boarding pass for Mars. Then the dawn comes up over the river, and they are all still here.</p>
 	</div>
 </section>
 
@@ -108,7 +107,6 @@
 	.line { font-size: clamp(1.2rem, 2.6vw, 1.7rem); font-style: italic; margin: 0 0 1.6em; }
 	.cta { display: flex; gap: 14px; flex-wrap: wrap; }
 	.meta { color: var(--muted); font-size: 0.95rem; margin: 18px 0 0; }
-	.synopsis { max-width: var(--text); font-size: 1.2rem; margin: 1.2em 0 0; }
 	.donate-band { background: var(--yellow); color: var(--night); padding: 36px 0; }
 	.donate-band .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 	.donate-band p { margin: 0; font-size: 1.25rem; font-weight: 500; }
