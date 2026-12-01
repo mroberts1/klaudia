@@ -148,6 +148,9 @@
 	.poster:hover .play { transform: translate(-50%, -50%) scale(1.08); }
 	.subs { position: absolute; left: 8%; right: 8%; bottom: 14%; text-align: center; pointer-events: none; }
 	.subs span { color: var(--yellow); font-weight: 500; font-size: clamp(11px, 1.5cqw, 30px); line-height: 1.3; letter-spacing: 0.01em; white-space: pre-line; text-shadow: 0 0 6px rgb(0 0 0 / 0.85), 0 1px 2px rgb(0 0 0 / 0.9); }
+	/* full screen: a few px bigger (#565): 14 px on a phone instead of 11, 32 px on a 1920 screen instead of 29 */
+	.player:fullscreen .subs span, .player.expanded .subs span { font-size: clamp(14px, 1.7cqw, 32px); }
+	.player:-webkit-full-screen .subs span { font-size: clamp(14px, 1.7cqw, 32px); }
 	.full { position: absolute; right: 12px; bottom: calc(22% + 8px); width: 34px; height: 34px; padding: 7px; border: 0; border-radius: 4px; background: rgb(10 18 34 / 0.55); color: var(--yellow); cursor: pointer; opacity: 0; transition: opacity 0.2s; }
 	.full svg { width: 100%; height: 100%; display: block; }
 	.player:hover .full, .full:focus-visible { opacity: 1; }
