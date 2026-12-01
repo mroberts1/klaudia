@@ -1,19 +1,98 @@
 <script>
 	// A light YouTube player: the poster and a play button, and the real player only after a click.
+	// The subtitles are drawn here, in the site's yellow, from the Ukrainian SRT; YouTube's own caption
+	// module is unloaded so its captions (automatic English included) never show on this page.
+	import { onDestroy } from 'svelte';
+	import srt from './starshield-uk.srt?raw';
+
 	let { id, title, poster } = $props();
 	let playing = $state(false);
+	let line = $state('');
+	let canFull = $state(false);
+	let box, host, timer;
+
+	const stamp = (h, m, s, ms) => +h * 3600 + +m * 60 + +s + +ms / 1000;
+	const cues = srt
+		.replace(/\r/g, '')
+		.trim()
+		.split(/\n\s*\n/)
+		.map((block) => {
+			const rows = block.split('\n');
+			const i = rows.findIndex((r) => r.includes('-->'));
+			const m = rows[i]?.match(/(\d+):(\d+):(\d+)[,.](\d+)\s*-->\s*(\d+):(\d+):(\d+)[,.](\d+)/);
+			return m && { a: stamp(m[1], m[2], m[3], m[4]), b: stamp(m[5], m[6], m[7], m[8]), text: rows.slice(i + 1).join('\n') };
+		})
+		.filter(Boolean);
+
+	function loadApi() {
+		if (window.YT?.Player) return Promise.resolve(window.YT);
+		return new Promise((resolve) => {
+			const before = window.onYouTubeIframeAPIReady;
+			window.onYouTubeIframeAPIReady = () => {
+				before?.();
+				resolve(window.YT);
+			};
+			if (!document.querySelector('script[src="https://www.youtube.com/iframe_api"]')) {
+				const s = document.createElement('script');
+				s.src = 'https://www.youtube.com/iframe_api';
+				document.head.append(s);
+			}
+		});
+	}
+
+	function noCaptions(p) {
+		try {
+			p.unloadModule('captions');
+			p.unloadModule('cc');
+		} catch {}
+	}
+
+	async function play() {
+		playing = true;
+		canFull = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+		const YT = await loadApi();
+		new YT.Player(host, {
+			host: 'https://www.youtube-nocookie.com',
+			videoId: id,
+			width: '100%',
+			height: '100%',
+			// fs=0 where the whole player box can go full screen (our button, right side above YouTube's
+			// bottom row, clear of its top-right buttons), so the subtitles come along
+			playerVars: { autoplay: 1, rel: 0, playsinline: 1, cc_load_policy: 0, iv_load_policy: 3, fs: canFull ? 0 : 1 },
+			events: {
+				onReady: (e) => {
+					noCaptions(e.target);
+					e.target.playVideo();
+					timer = setInterval(() => {
+						const t = e.target.getCurrentTime?.() ?? 0;
+						line = cues.find((c) => t >= c.a && t < c.b)?.text ?? '';
+					}, 100);
+				},
+				onApiChange: (e) => noCaptions(e.target),
+				onStateChange: (e) => noCaptions(e.target)
+			}
+		});
+	}
+
+	function fullScreen() {
+		if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+		else (box.requestFullscreen || box.webkitRequestFullscreen).call(box);
+	}
+
+	onDestroy(() => clearInterval(timer));
 </script>
 
-<div class="player">
+<div class="player" bind:this={box}>
 	{#if playing}
-		<iframe
-			src="https://www.youtube-nocookie.com/embed/{id}?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=uk"
-			{title}
-			allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
-			allowfullscreen
-		></iframe>
+		<div class="frame"><div bind:this={host}></div></div>
+		<div class="subs" lang="uk" aria-hidden="true">{#if line}<span>{line}</span>{/if}</div>
+		{#if canFull}
+			<button class="full" onclick={fullScreen} aria-label="Full screen">
+				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+			</button>
+		{/if}
 	{:else}
-		<button onclick={() => (playing = true)} aria-label="Play {title}">
+		<button class="poster" onclick={play} aria-label="Play {title}">
 			<img src={poster} alt="" />
 			<span class="play" aria-hidden="true">
 				<svg viewBox="0 0 68 48"><path d="M66.5 7.7A8.5 8.5 0 0 0 60.5 1.7C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4A8.5 8.5 0 0 0 1.5 7.7C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6c5.3 1.4 26.5 1.4 26.5 1.4s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#FBD246"/><path d="M27 34.3 45 24 27 13.7z" fill="#0a1222"/></svg>
@@ -23,11 +102,20 @@
 </div>
 
 <style>
-	.player { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; overflow: hidden; box-shadow: 0 20px 60px rgb(0 0 0 / 0.5); }
-	iframe, button, img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-	button { padding: 0; cursor: pointer; background: none; }
+	.player { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; overflow: hidden; box-shadow: 0 20px 60px rgb(0 0 0 / 0.5); container-type: inline-size; }
+	.player:fullscreen { border-radius: 0; aspect-ratio: auto; width: 100vw; height: 100vh; }
+	.player:-webkit-full-screen { border-radius: 0; aspect-ratio: auto; width: 100vw; height: 100vh; }
+	.frame, .frame :global(iframe), .poster, img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+	.poster { padding: 0; cursor: pointer; background: none; }
 	img { object-fit: cover; transition: filter 0.3s; }
-	button:hover img { filter: brightness(1.08); }
+	.poster:hover img { filter: brightness(1.08); }
 	.play { position: absolute; left: 50%; top: 50%; width: 88px; transform: translate(-50%, -50%); transition: transform 0.2s; }
-	button:hover .play { transform: translate(-50%, -50%) scale(1.08); }
+	.poster:hover .play { transform: translate(-50%, -50%) scale(1.08); }
+	.subs { position: absolute; left: 8%; right: 8%; bottom: 14%; text-align: center; pointer-events: none; }
+	.subs span { color: var(--yellow); font-weight: 500; font-size: clamp(11px, 1.5cqw, 30px); line-height: 1.3; letter-spacing: 0.01em; white-space: pre-line; text-shadow: 0 0 6px rgb(0 0 0 / 0.85), 0 1px 2px rgb(0 0 0 / 0.9); }
+	.full { position: absolute; right: 12px; bottom: calc(22% + 8px); width: 34px; height: 34px; padding: 7px; border: 0; border-radius: 4px; background: rgb(10 18 34 / 0.55); color: var(--yellow); cursor: pointer; opacity: 0; transition: opacity 0.2s; }
+	.full svg { width: 100%; height: 100%; display: block; }
+	.player:hover .full, .full:focus-visible { opacity: 1; }
+	@media (hover: none) { .full { opacity: 0.8; } }
+	@container (max-width: 560px) { .full { bottom: 42%; } }
 </style>
