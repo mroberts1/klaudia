@@ -8,7 +8,8 @@
 	let { id, title, poster } = $props();
 	let playing = $state(false);
 	let line = $state('');
-	let canFull = $state(false);
+	let expanded = $state(false);
+	let isFull = $state(false);
 	let box, host, timer;
 
 	const stamp = (h, m, s, ms) => +h * 3600 + +m * 60 + +s + +ms / 1000;
@@ -49,16 +50,15 @@
 
 	async function play() {
 		playing = true;
-		canFull = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
 		const YT = await loadApi();
 		new YT.Player(host, {
 			host: 'https://www.youtube-nocookie.com',
 			videoId: id,
 			width: '100%',
 			height: '100%',
-			// fs=0 where the whole player box can go full screen (our button, right side above YouTube's
-			// bottom row, clear of its top-right buttons), so the subtitles come along
-			playerVars: { autoplay: 1, rel: 0, playsinline: 1, cc_load_policy: 0, iv_load_policy: 3, fs: canFull ? 0 : 1 },
+			// fs=0: full screen goes through our button, so the subtitles come along (YouTube's own full
+			// screen, and the iPhone's native one, would leave them behind)
+			playerVars: { autoplay: 1, rel: 0, playsinline: 1, cc_load_policy: 0, iv_load_policy: 3, fs: 0 },
 			events: {
 				onReady: (e) => {
 					noCaptions(e.target);
@@ -74,23 +74,53 @@
 		});
 	}
 
-	function fullScreen() {
-		if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
-		else (box.requestFullscreen || box.webkitRequestFullscreen).call(box);
+	// Real full screen where the browser allows it for a page element (desktop, Android, iPad);
+	// on an iPhone, where only a bare video may go full screen, the player fills the window instead.
+	const fsElement = () => document.fullscreenElement || document.webkitFullscreenElement;
+	function expand(on) {
+		expanded = on;
+		document.documentElement.style.overflow = on ? 'hidden' : '';
 	}
+	async function fullScreen() {
+		if (expanded) return expand(false);
+		if (fsElement()) return (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+		const request = box.requestFullscreen || box.webkitRequestFullscreen;
+		if (request && (document.fullscreenEnabled || document.webkitFullscreenEnabled)) {
+			try {
+				await request.call(box);
+				screen.orientation?.lock?.('landscape').catch(() => {});
+				return;
+			} catch {}
+		}
+		expand(true);
+	}
+	function onFsChange() {
+		isFull = fsElement() === box;
+		if (!isFull) screen.orientation?.unlock?.();
+	}
+	const onKey = (e) => e.key === 'Escape' && expanded && expand(false);
 
-	onDestroy(() => clearInterval(timer));
+	onDestroy(() => {
+		clearInterval(timer);
+		if (expanded) expand(false);
+	});
 </script>
 
-<div class="player" bind:this={box}>
+<svelte:document onfullscreenchange={onFsChange} onwebkitfullscreenchange={onFsChange} onkeydown={onKey} />
+
+<div class="player" class:expanded bind:this={box}>
 	{#if playing}
-		<div class="frame"><div bind:this={host}></div></div>
-		<div class="subs" lang="uk" aria-hidden="true">{#if line}<span>{line}</span>{/if}</div>
-		{#if canFull}
-			<button class="full" onclick={fullScreen} aria-label="Full screen">
-				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+		<div class="stage">
+			<div class="frame"><div bind:this={host}></div></div>
+			<div class="subs" lang="uk" aria-hidden="true">{#if line}<span>{line}</span>{/if}</div>
+			<button class="full" onclick={fullScreen} aria-label={expanded || isFull ? 'Exit full screen' : 'Full screen'}>
+				{#if expanded || isFull}
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v6H3M21 9h-6V3M15 21v-6h6M3 15h6v6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+				{:else}
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+				{/if}
 			</button>
-		{/if}
+		</div>
 	{:else}
 		<button class="poster" onclick={play} aria-label="Play {title}">
 			<img src={poster} alt="" />
@@ -103,8 +133,13 @@
 
 <style>
 	.player { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; overflow: hidden; box-shadow: 0 20px 60px rgb(0 0 0 / 0.5); container-type: inline-size; }
-	.player:fullscreen { border-radius: 0; aspect-ratio: auto; width: 100vw; height: 100vh; }
-	.player:-webkit-full-screen { border-radius: 0; aspect-ratio: auto; width: 100vw; height: 100vh; }
+	.player:fullscreen { border-radius: 0; aspect-ratio: auto; width: 100vw; height: 100vh; container-type: size; }
+	.player:-webkit-full-screen { border-radius: 0; aspect-ratio: auto; width: 100vw; height: 100vh; container-type: size; }
+	.player.expanded { position: fixed; inset: 0; z-index: 1000; border-radius: 0; aspect-ratio: auto; width: 100vw; height: 100vh; height: 100dvh; container-type: size; box-shadow: none; }
+	/* the video area: the whole box normally, the largest 16:9 rectangle in full screen, so the subtitles sit on the picture */
+	.stage { position: absolute; inset: 0; margin: auto; width: 100%; height: 100%; container-type: inline-size; }
+	.player:fullscreen .stage, .player.expanded .stage { width: min(100cqw, 100cqh * 16 / 9); height: min(100cqh, 100cqw * 9 / 16); }
+	.player:-webkit-full-screen .stage { width: min(100cqw, 100cqh * 16 / 9); height: min(100cqh, 100cqw * 9 / 16); }
 	.frame, .frame :global(iframe), .poster, img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 	.poster { padding: 0; cursor: pointer; background: none; }
 	img { object-fit: cover; transition: filter 0.3s; }
@@ -117,5 +152,6 @@
 	.full svg { width: 100%; height: 100%; display: block; }
 	.player:hover .full, .full:focus-visible { opacity: 1; }
 	@media (hover: none) { .full { opacity: 0.8; } }
+	.expanded .full { opacity: 0.8; }
 	@container (max-width: 560px) { .full { bottom: 42%; } }
 </style>
