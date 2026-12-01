@@ -8,7 +8,7 @@ fleece and cargo trousers. Her first video is **STARSHIELD**, a song asking Elon
 This repository holds what you need to make your own Klavdiia video: her character sheet, the text that describes her
 to an image or video model, the prompts STARSHIELD was made with, and the story of how it was made.
 
-**▶ Watch STARSHIELD on YouTube: https://youtu.be/sWDuweT7xW0**
+**▶ Watch STARSHIELD on YouTube: https://youtu.be/y4nCL5Ze80E**
 
 **Please donate to Ukraine via UNITED24: https://u24.gov.ua/**
 
@@ -16,9 +16,9 @@ to an image or video model, the prompts STARSHIELD was made with, and the story 
 
 A 3:59 music video. Her question runs through every chorus: *Is there life on Mars, Elon?*
 
-- Watch: [YouTube](https://youtu.be/sWDuweT7xW0)
+- Watch: [YouTube](https://youtu.be/y4nCL5Ze80E)
 - Donate: [UNITED24](https://u24.gov.ua/), the official fundraising platform of Ukraine
-- Subtitles: English and Ukrainian on YouTube (CC); the player on the website shows the Ukrainian ones
+- Subtitles: Ukrainian, burned into the picture; Chinese (Simplified) as a YouTube track (CC)
 - How it was made: [making-of.md](making-of.md)
 - The lyric: [lyrics.md](lyrics.md)
 

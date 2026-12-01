@@ -100,9 +100,13 @@ AAC audio at 48 kHz. The end card asks for donations through UNITED24, Ukraine's
 
 ## Subtitles
 
-On YouTube the video carries English and Ukrainian subtitles; the player on the website draws the Ukrainian ones itself,
-in the site's yellow. Nothing is burned into the picture. The Ukrainian ones began as my translation of the lyric, checked
-against DeepL, and were then corrected for the release.
+The Ukrainian subtitles are burned into the picture, in the site's yellow (Montserrat SemiBold, which has the Ukrainian
+letters), so they show on every player, in full screen and on any site. Where a line would cover something drawn in the
+picture, the 1,000,000 counter on Mars, it moves to the top. They began as my translation of the lyric, checked against
+DeepL, and were then corrected for the release. Martin chose the size from 10-second test clips.
+
+On YouTube there is also a Chinese (Simplified) track that can be switched on under CC. It sits at the top of the frame,
+clear of the Ukrainian lines. It is my translation of the English lyric, checked against DeepL.
 
 ## The tools
 
