@@ -31,7 +31,7 @@
 <section id="watch" class="watch">
 	<div class="wrap">
 		<YouTube id="sWDuweT7xW0" title="STARSHIELD (КЛАВДІЯ)" poster="/poster.jpg" />
-		<p class="meta">STARSHIELD · 3:59 · English and Ukrainian subtitles (CC in the player) · <a href="https://youtu.be/sWDuweT7xW0" target="_blank" rel="noopener">Open on YouTube</a></p>
+		<p class="meta">STARSHIELD · 3:59 · Ukrainian subtitles (CC in the player) · <a href="https://youtu.be/sWDuweT7xW0" target="_blank" rel="noopener">Open on YouTube</a></p>
 	</div>
 </section>
 

@@ -7,7 +7,7 @@
 <div class="player">
 	{#if playing}
 		<iframe
-			src="https://www.youtube-nocookie.com/embed/{id}?autoplay=1&rel=0"
+			src="https://www.youtube-nocookie.com/embed/{id}?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=uk"
 			{title}
 			allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
 			allowfullscreen

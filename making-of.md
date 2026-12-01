@@ -100,9 +100,8 @@ AAC audio at 48 kHz. The end card asks for donations through UNITED24, Ukraine's
 
 ## Subtitles
 
-English subtitles follow the sung lines. The Ukrainian ones are my translation, checked against DeepL, with the formal
-*ви* when she speaks to Elon, as a stranger is addressed in Ukrainian. Both
-can be switched on in the player; nothing is burned into the picture.
+The video carries Ukrainian subtitles, on by default in the player; nothing is burned into the picture. They began as my
+translation of the lyric, checked against DeepL, and were then corrected for the release.
 
 ## The tools
 
