@@ -100,8 +100,9 @@ AAC audio at 48 kHz. The end card asks for donations through UNITED24, Ukraine's
 
 ## Subtitles
 
-The video carries Ukrainian subtitles, on by default in the player; nothing is burned into the picture. They began as my
-translation of the lyric, checked against DeepL, and were then corrected for the release.
+On YouTube the video carries English and Ukrainian subtitles; the player on the website draws the Ukrainian ones itself,
+in the site's yellow. Nothing is burned into the picture. The Ukrainian ones began as my translation of the lyric, checked
+against DeepL, and were then corrected for the release.
 
 ## The tools
 

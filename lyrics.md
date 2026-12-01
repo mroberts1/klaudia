@@ -1,6 +1,6 @@
 # STARSHIELD: the lyric
 
-Sung in English; the video carries Ukrainian subtitles.
+Sung in English; on YouTube the video carries English and Ukrainian subtitles, and the player on the website shows the Ukrainian ones.
 
 **Intro**  
 Starshield, Starshield  

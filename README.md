@@ -18,7 +18,7 @@ A 3:59 music video. Her question runs through every chorus: *Is there life on Ma
 
 - Watch: [YouTube](https://youtu.be/sWDuweT7xW0)
 - Donate: [UNITED24](https://u24.gov.ua/), the official fundraising platform of Ukraine
-- Subtitles: Ukrainian, on by default in the player
+- Subtitles: English and Ukrainian on YouTube (CC); the player on the website shows the Ukrainian ones
 - How it was made: [making-of.md](making-of.md)
 - The lyric: [lyrics.md](lyrics.md)
 
