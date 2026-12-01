@@ -32,7 +32,7 @@
 	<div class="wrap">
 		<p class="pages"><a href="/#watch">Watch</a> · <a href="/making-of">Making-of</a> · <a href="/prompts">Prompts</a> · <a href="/lyrics">Lyrics</a> · <a href={REPO} target="_blank" rel="noopener">GitHub</a></p>
 		<p class="donate">Please donate to Ukraine via UNITED24: <a href="https://u24.gov.ua/" target="_blank" rel="noopener">https://u24.gov.ua/</a></p>
-		<p>Directed by Martin Roberts · Production by Claude Opus 5.5 (Anthropic) through the Claudia Grok Bot · Klaudia is based on Claudia, an open character by <a href="https://www.youtube.com/@anabology" target="_blank" rel="noopener">@anabology</a> (<a href="https://claudia.gallery" target="_blank" rel="noopener">claudia.gallery</a>)</p>
+		<p>Directed by Martin Roberts · Production by Claude Opus 5.5 (Anthropic) through the Claudia Grok Bot · Klavdiia is based on Claudia, an open character by <a href="https://www.youtube.com/@anabology" target="_blank" rel="noopener">@anabology</a> (<a href="https://claudia.gallery" target="_blank" rel="noopener">claudia.gallery</a>)</p>
 		<p>Made with AI: Seedance, Higgsfield, Suno, GPT Image, Grok Imagine; colour and titles in code. Sheet, text and prompts under the <a href="{REPO}/blob/main/LICENSE" target="_blank" rel="noopener">MIT licence</a> · <a href={REPO} target="_blank" rel="noopener">Source on GitHub</a></p>
 	</div>
 </footer>

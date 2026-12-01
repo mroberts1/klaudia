@@ -28,10 +28,10 @@ check: mouth opening per frame against the real vocal. See [the making-of](makin
 
 【Reference Asset Roles】
 Use @Image1 as the first frame: it sets her look, the rooftop at night, the light and the camera's starting view.
-@Image2 is Klaudia's reference sheet: use it only for her face, hair and skin. It is never shown; its layout and plain background are not used.
+@Image2 is Klavdiia's reference sheet: use it only for her face, hair and skin. It is never shown; its layout and plain background are not used.
 @Audio1 is her own singing voice and the whole soundtrack; her mouth follows it.
 
-【Subject】 Klaudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one narrow streak through the bangs on her right side, light cornflower blue blending into golden-blonde yellow toward the tips, a small hand-crocheted yellow sunflower brooch pinned in her hair above her left temple, wearing a plain dark olive-green military-style crew-neck fleece sweatshirt worn loose and dark olive cargo trousers; no insignia, no patches, no flags, no lettering. One Klaudia only.
+【Subject】 Klavdiia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one narrow streak through the bangs on her right side, light cornflower blue blending into golden-blonde yellow toward the tips, a small hand-crocheted yellow sunflower brooch pinned in her hair above her left temple, wearing a plain dark olive-green military-style crew-neck fleece sweatshirt worn loose and dark olive cargo trousers; no insignia, no patches, no flags, no lettering. One Klavdiia only.
 
 【World】 Kyiv in wartime: the flat rooftop of a concrete panel block at night, antennas and a rusty water tank behind her, lit windows of the blocks around; 35mm film, a saturated 1970s colour print, fine grain.
 
@@ -60,10 +60,10 @@ Use @Image1 as the first frame: it sets her look, the rooftop at night, the ligh
 
 【Reference Asset Roles】
 Use @Image1 as the first frame: it sets her look, the night rooftop, the boarding pass in her hand, the light and the camera's starting view.
-@Image2 is Klaudia's reference sheet: use it only for her face, hair and skin. It is never shown.
+@Image2 is Klavdiia's reference sheet: use it only for her face, hair and skin. It is never shown.
 @Audio1 is her own singing voice and the whole soundtrack; her mouth follows it.
 
-【Subject】 Klaudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one narrow streak through the bangs on her right side, light cornflower blue blending into golden-blonde yellow toward the tips, a small hand-crocheted yellow sunflower brooch pinned in her hair above her left temple, wearing a plain dark olive-green military-style crew-neck fleece sweatshirt worn loose and dark olive cargo trousers; no insignia, no patches, no flags, no lettering. One Klaudia only.
+【Subject】 Klavdiia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one narrow streak through the bangs on her right side, light cornflower blue blending into golden-blonde yellow toward the tips, a small hand-crocheted yellow sunflower brooch pinned in her hair above her left temple, wearing a plain dark olive-green military-style crew-neck fleece sweatshirt worn loose and dark olive cargo trousers; no insignia, no patches, no flags, no lettering. One Klavdiia only.
 
 【World】 Kyiv in wartime at night: the flat concrete rooftop of a panel block, a rusty water tank and TV antennas, lit windows in the blocks around; 35mm film, a saturated 1970s colour print, fine grain.
 
@@ -92,10 +92,10 @@ Use @Image1 as the first frame: it sets her look, the night rooftop, the boardin
 
 【Reference Asset Roles】
 Use @Image1 as the first frame: it sets her look, the place, the old woman beside her with her sack of potatoes, the light and the camera's starting view.
-@Image2 is Klaudia's reference sheet: use it only for her face, hair and skin. It is never shown; its layout and plain background are not used.
+@Image2 is Klavdiia's reference sheet: use it only for her face, hair and skin. It is never shown; its layout and plain background are not used.
 @Audio1 is her own singing voice and the whole soundtrack; her mouth follows it.
 
-【Subject】 Klaudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one narrow streak through the bangs on her right side, light cornflower blue blending into golden-blonde yellow toward the tips, a small hand-crocheted yellow sunflower brooch pinned in her hair above her left temple, wearing a plain dark olive-green military-style crew-neck fleece sweatshirt worn loose and dark olive cargo trousers; no insignia, no patches, no flags, no lettering. One Klaudia only. Beside her stands a real, ordinary Kyiv pensioner, as she is in life: short grey hair, no headscarf, a plain dark wool coat over a grey knitted cardigan, a tired, intelligent, quietly warm face; she holds a plain burlap sack of potatoes low against her side.
+【Subject】 Klavdiia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one narrow streak through the bangs on her right side, light cornflower blue blending into golden-blonde yellow toward the tips, a small hand-crocheted yellow sunflower brooch pinned in her hair above her left temple, wearing a plain dark olive-green military-style crew-neck fleece sweatshirt worn loose and dark olive cargo trousers; no insignia, no patches, no flags, no lettering. One Klavdiia only. Beside her stands a real, ordinary Kyiv pensioner, as she is in life: short grey hair, no headscarf, a plain dark wool coat over a grey knitted cardigan, a tired, intelligent, quietly warm face; she holds a plain burlap sack of potatoes low against her side.
 
 【World】 Kyiv in wartime: a dim building basement shelter, a caged wall lamp, people resting on bedding in the background; 35mm film, a saturated 1970s colour print, fine grain.
 

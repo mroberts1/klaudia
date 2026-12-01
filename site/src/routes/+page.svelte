@@ -6,7 +6,7 @@
 	const background = md(section(readme, 'Why: the background'));
 	const keep = md((readme.split('### Keep her herself')[1] || '').split('\n## ')[0]);
 	const site = 'https://klavdiia.pages.dev';
-	const description = 'Klaudia is an open character for music videos for Ukraine. Watch STARSHIELD, and make your own with her character sheet and prompts.';
+	const description = 'Klavdiia is an open character for music videos for Ukraine. Watch STARSHIELD, and make your own with her character sheet and prompts.';
 </script>
 
 <svelte:head>
@@ -20,7 +20,7 @@
 </svelte:head>
 
 <div class="hero">
-	<img src="/stills/dawn.jpg" alt="Klaudia on a Kyiv rooftop at dawn, looking out over the Dnipro" />
+	<img src="/stills/dawn.jpg" alt="Klavdiia on a Kyiv rooftop at dawn, looking out over the Dnipro" />
 	<div class="wrap hero-text">
 		<p class="kicker">КЛАВДІЯ presents</p>
 		<h1>STARSHIELD</h1>
@@ -45,13 +45,13 @@
 <section>
 	<div class="wrap two">
 		<div class="prose">
-			<h2><span class="tag">The character</span>Who is Klaudia?</h2>
-			<p><strong>Klaudia is an open character for anyone who wants to make a music video for Ukraine.</strong> She is the Ukrainian alter ego of <a href="https://claudia.gallery" target="_blank" rel="noopener">Claudia</a>, @anabology's open character: the same black bob and heavy bangs, with a streak of cornflower blue fading into golden yellow, a small crocheted sunflower in her hair, and a plain olive fleece and cargo trousers.</p>
+			<h2><span class="tag">The character</span>Who is Klavdiia?</h2>
+			<p><strong>Klavdiia is an open character for anyone who wants to make a music video for Ukraine.</strong> She is the Ukrainian alter ego of <a href="https://claudia.gallery" target="_blank" rel="noopener">Claudia</a>, @anabology's open character: the same black bob and heavy bangs, with a streak of cornflower blue fading into golden yellow, a small crocheted sunflower in her hair, and a plain olive fleece and cargo trousers.</p>
 			<p>Her character sheet, the words that describe her and the prompts her first video was made with are free to use.</p>
-			<p><a class="btn" href="/prompts">Her prompts</a> &nbsp; <a class="btn" href="https://raw.githubusercontent.com/mroberts1/klaudia/main/klaudia-character-sheet.png" target="_blank" rel="noopener">Full-size sheet</a></p>
+			<p><a class="btn" href="/prompts">Her prompts</a> &nbsp; <a class="btn" href="https://raw.githubusercontent.com/mroberts1/klavdiia/main/klavdiia-character-sheet.png" target="_blank" rel="noopener">Full-size sheet</a></p>
 		</div>
-		<a class="sheet" href="https://raw.githubusercontent.com/mroberts1/klaudia/main/klaudia-character-sheet.png" target="_blank" rel="noopener">
-			<img src="/klaudia-character-sheet.jpg" alt="Klaudia's character sheet: her face from five angles, five expressions, and full length from the front, side and back" loading="lazy" />
+		<a class="sheet" href="https://raw.githubusercontent.com/mroberts1/klavdiia/main/klavdiia-character-sheet.png" target="_blank" rel="noopener">
+			<img src="/klavdiia-character-sheet.jpg" alt="Klavdiia's character sheet: her face from five angles, five expressions, and full length from the front, side and back" loading="lazy" />
 		</a>
 	</div>
 </section>
@@ -67,9 +67,9 @@
 
 <section>
 	<div class="wrap">
-		<h2><span class="tag">Your turn</span>Make your own Klaudia video</h2>
+		<h2><span class="tag">Your turn</span>Make your own Klavdiia video</h2>
 		<div class="cards">
-			<a class="card" href="https://raw.githubusercontent.com/mroberts1/klaudia/main/klaudia-character-sheet.png" target="_blank" rel="noopener">
+			<a class="card" href="https://raw.githubusercontent.com/mroberts1/klavdiia/main/klavdiia-character-sheet.png" target="_blank" rel="noopener">
 				<h3>Character sheet</h3>
 				<p>Her face from five angles, five expressions, full length front, side and back. The reference image for every still and video take.</p>
 			</a>
@@ -83,7 +83,7 @@
 			</a>
 			<a class="card" href="https://github.com/anabologyco-maker/claudia-bot" target="_blank" rel="noopener">
 				<h3>The Claudia Grok Bot</h3>
-				<p>The open toolkit the video was made with: you decide, Claude produces. Swap in Klaudia's sheet and text.</p>
+				<p>The open toolkit the video was made with: you decide, Claude produces. Swap in Klavdiia's sheet and text.</p>
 			</a>
 		</div>
 		<div class="prose keep">

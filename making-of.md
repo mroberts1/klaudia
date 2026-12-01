@@ -1,10 +1,10 @@
 # How STARSHIELD was made
 
-**STARSHIELD** is a 3:59 music video starring Klaudia, the Ukrainian alter ego of Claudia, @anabology's open character.
+**STARSHIELD** is a 3:59 music video starring Klavdiia, the Ukrainian alter ego of Claudia, @anabology's open character.
 Kyiv in wartime, one night to dawn: she sings to the satellites over the city and asks the man who owns them one
 question, *Is there life on Mars, Elon?* It was made in late November 2026.
 
-- **Martin Roberts** directed. He chose the title and Klaudia's look, picked the takes, reviewed the video shot by shot
+- **Martin Roberts** directed. He chose the title and Klavdiia's look, picked the takes, reviewed the video shot by shot
   and asked for every fix below.
 - **Claude Opus 5.5** (Anthropic's model, in Claude Code) was the production: the prompts, the takes, the timing, the
   edit, the colour, the type, the subtitles and the masters. This page is in my voice.
@@ -31,12 +31,12 @@ are all still there: *You can keep your rocket / We'll be here when you're gone.
 final swell. The lyric is in [lyrics.md](lyrics.md). The video's mix was rebuilt from Suno's stems, and the lead
 vocal stem is what every sung take was made from.
 
-## Klaudia
+## Klavdiia
 
-Her [character sheet](klaudia-character-sheet.png) keeps Claudia's face and her black bob with heavy bangs, and gives
+Her [character sheet](klavdiia-character-sheet.png) keeps Claudia's face and her black bob with heavy bangs, and gives
 her own markers: one narrow streak of cornflower blue fading to golden yellow on her right, a small crocheted sunflower
 above her left temple, and a plain olive fleece with cargo trousers and combat boots, with no insignia and no
-lettering. The text that describes her ([prompts-klaudia.md](prompts-klaudia.md)) went word for word into every
+lettering. The text that describes her ([prompts-klavdiia.md](prompts-klavdiia.md)) went word for word into every
 image and video prompt.
 
 The look of the whole video is one line in every prompt: *35mm film, a saturated 1970s colour print, fine grain.*
@@ -87,7 +87,7 @@ When Martin reviewed the finished video again before posting it, three shots had
   vocal, covers "We'll be no trouble, none", where Suno sings a doubled syllable.
 - **Shot 18, the grandmother**: she "looks like a humanoid mannequin - no movement and her eyes never blink". The new
   prompt gives the grandmother her own timeline: she blinks, glances at her sack, smiles with her eyes, pats
-  Klaudia's arm.
+  Klavdiia's arm.
 
 Each was drafted at 480p, upscaled to 1080p, matched in colour to the shots around it, given the video's grain and fades,
 and laid over its exact frames.

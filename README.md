@@ -1,11 +1,11 @@
-# КЛАВДІЯ (Klaudia)
+# КЛАВДІЯ (Klavdiia)
 
-**Klaudia is an open character for anyone who wants to make a music video for Ukraine.** She is the Ukrainian
+**Klavdiia is an open character for anyone who wants to make a music video for Ukraine.** She is the Ukrainian
 alter ego of [Claudia](https://claudia.gallery), @anabology's open character: the same black bob and heavy bangs, but with
 a streak of cornflower blue fading into golden yellow, a small crocheted sunflower in her hair, and a plain olive
 fleece and cargo trousers. Her first video is **STARSHIELD**, a song asking Elon Musk about the satellites over Kyiv.
 
-This repository holds what you need to make your own Klaudia video: her character sheet, the text that describes her
+This repository holds what you need to make your own Klavdiia video: her character sheet, the text that describes her
 to an image or video model, the prompts STARSHIELD was made with, and the story of how it was made.
 
 **▶ Watch STARSHIELD on YouTube: https://youtu.be/sWDuweT7xW0**
@@ -63,19 +63,19 @@ military version is controlled by the U.S. military and the president; who order
    September 2026 Update](https://ukraine.un.org/sites/default/files/2026-10/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28September%202026%29_ENG.pdf)."
    *United Nations Ukraine*, October 2026.
 
-## Make your own Klaudia video
+## Make your own Klavdiia video
 
 | File | What it is |
 |---|---|
-| [klaudia-character-sheet.png](klaudia-character-sheet.png) | Her character sheet: face from five angles, five expressions, full length front, side and back. Give it to the image or video model as the reference for her face, hair and clothes. |
-| [prompts-klaudia.md](prompts-klaudia.md) | The text that describes her, word for word, and the rules that kept her consistent. |
+| [klavdiia-character-sheet.png](klavdiia-character-sheet.png) | Her character sheet: face from five angles, five expressions, full length front, side and back. Give it to the image or video model as the reference for her face, hair and clothes. |
+| [prompts-klavdiia.md](prompts-klavdiia.md) | The text that describes her, word for word, and the rules that kept her consistent. |
 | [prompts-seedance.md](prompts-seedance.md) | Three of STARSHIELD's video prompts (Seedance 2.5), as written, with notes on why they are built that way. |
 | [making-of.md](making-of.md) | How STARSHIELD was made, step by step, including what failed. |
 | [site/](site/) | The source of the website: a Svelte site built from these same files and hosted on Cloudflare Pages. |
 
 The quickest way in is the [Claudia Grok Bot](https://github.com/anabologyco-maker/claudia-bot): an open toolkit in
 which Grok passes your words to Claude, Claude does the production (concept, lyric, board, prompts, edit), and you
-decide at six checkpoints. Swap Claudia's sheet and identity text for Klaudia's and it makes her videos the same way.
+decide at six checkpoints. Swap Claudia's sheet and identity text for Klavdiia's and it makes her videos the same way.
 You can also use the sheet and the prompts by hand with any image model and Seedance.
 
 ### Keep her herself
@@ -91,7 +91,7 @@ You can also use the sheet and the prompts by hand with any image model and Seed
 
 - Directed by **Martin Roberts**.
 - Production by **Claude Opus 5.5** (Anthropic), working through the Claudia Grok Bot; Grok ran the browser jobs.
-- Klaudia is based on Claudia, an open character by **@anabology** (claudia.gallery).
+- Klavdiia is based on Claudia, an open character by **@anabology** (claudia.gallery).
 - Made with AI: Seedance, Higgsfield, Suno, GPT Image, Grok Imagine; colour and titles in code.
 
 ## Licence

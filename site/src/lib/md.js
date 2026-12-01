@@ -1,14 +1,14 @@
 import { marked } from 'marked';
 
-const REPO = 'https://github.com/mroberts1/klaudia';
+const REPO = 'https://github.com/mroberts1/klavdiia';
 
 // Links between the repo's files become links between the site's pages.
 const LINKS = {
 	'making-of.md': '/making-of',
-	'prompts-klaudia.md': '/prompts#klaudia',
+	'prompts-klavdiia.md': '/prompts#klavdiia',
 	'prompts-seedance.md': '/prompts#seedance',
 	'lyrics.md': '/lyrics',
-	'klaudia-character-sheet.png': 'https://raw.githubusercontent.com/mroberts1/klaudia/main/klaudia-character-sheet.png',
+	'klavdiia-character-sheet.png': 'https://raw.githubusercontent.com/mroberts1/klavdiia/main/klavdiia-character-sheet.png',
 	LICENSE: `${REPO}/blob/main/LICENSE`
 };
 
