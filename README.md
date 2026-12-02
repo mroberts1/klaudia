@@ -51,15 +51,18 @@ military version is controlled by the U.S. military and the president; who order
 
 ### Ukraine war updates
 
-4. Ivshina, Olga, and Yaroslava Kiryukhina. "[Russia's own figures show it has lost nearly 500,000 people in Ukraine
+4. Banco, Erin, and Gram Slattery. "[Exclusive: Order to limit Starshield for Ukraine came from inside White House,
+   sources say](https://www.reuters.com/world/europe/order-limit-starshield-ukraine-came-inside-white-house-sources-say-2026-10-15/)."
+   *Reuters*, October 15, 2026.
+5. Ivshina, Olga, and Yaroslava Kiryukhina. "[Russia's own figures show it has lost nearly 500,000 people in Ukraine
    war](https://www.bbc.com/news/articles/cmx27g533zwyo)." *BBC News*, November 25, 2026.
-5. Mediazona Data Department. "[Leaked Rosstat data reveals 500,000 Russian war dead—and the data is genuine.
+6. Mediazona Data Department. "[Leaked Rosstat data reveals 500,000 Russian war dead—and the data is genuine.
    Accounting for the missing, today's toll stands at around 700,000](https://en.zona.media/article/2026/11/23/rosstat_leaked)."
    *Mediazona*, November 23, 2026.
-6. "[At least 720,000 Russian soldiers killed in Ukraine by fall 2026, Meduza and Mediazona estimate in new analysis
+7. "[At least 720,000 Russian soldiers killed in Ukraine by fall 2026, Meduza and Mediazona estimate in new analysis
    that includes missing troops for the first time](https://meduza.io/en/news/2026/11/23/at-least-720-000-russian-soldiers-killed-in-ukraine-by-fall-2026-meduza-and-mediazona-estimate-in-new-analysis-that-includes-missing-troops-for-the-first-time)."
    *Meduza*, November 23, 2026.
-7. United Nations Human Rights Office of the High Commissioner. "[Ukraine: Protection of Civilians in Armed Conflict,
+8. United Nations Human Rights Office of the High Commissioner. "[Ukraine: Protection of Civilians in Armed Conflict,
    September 2026 Update](https://ukraine.un.org/sites/default/files/2026-10/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28September%202026%29_ENG.pdf)."
    *United Nations Ukraine*, October 2026.
 
