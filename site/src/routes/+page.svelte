@@ -58,7 +58,7 @@
 			<h2><span class="tag">The character</span>Who is Klavdiia?</h2>
 			<p><strong>Klavdiia is an open character for anyone who wants to make a music video for Ukraine.</strong> She is the Ukrainian alter ego of <a href="https://claudia.gallery" target="_blank" rel="noopener">Claudia</a>, @anabology's open character: the same black bob and heavy bangs, with a streak of cornflower blue fading into golden yellow, a small crocheted sunflower in her hair, and a plain olive fleece and cargo trousers.</p>
 			<p>Her character sheet, the words that describe her and the prompts her first video was made with are free to use.</p>
-			<p><a class="btn" href="/prompts">Her prompts</a> &nbsp; <a class="btn" href="https://raw.githubusercontent.com/mroberts1/klavdiia/main/klavdiia-character-sheet.png" target="_blank" rel="noopener">Full-size sheet</a></p>
+			<p><a class="btn" href="/prompts">Prompts</a> &nbsp; <a class="btn" href="https://raw.githubusercontent.com/mroberts1/klavdiia/main/klavdiia-character-sheet.png" target="_blank" rel="noopener">Full-size sheet</a></p>
 		</div>
 		<a class="sheet" href="https://raw.githubusercontent.com/mroberts1/klavdiia/main/klavdiia-character-sheet.png" target="_blank" rel="noopener">
 			<img src="/klavdiia-character-sheet.jpg" alt="Klavdiia's character sheet: her face from five angles, five expressions, and full length from the front, side and back" loading="lazy" />
