@@ -24,21 +24,21 @@ A 3:59 music video. Her question runs through every chorus: *Is there life on Ma
 
 ## Ukraine war updates
 
-- Banco, Erin, and Gram Slattery. "[Exclusive: Order to limit Starshield for Ukraine came from inside White House,
-   sources say](https://www.reuters.com/world/europe/order-limit-starshield-ukraine-came-inside-white-house-sources-say-2026-10-15/)."
-   *Reuters*, October 15, 2026.
 - Pirrong, Craig, and R.A.B. "[How Elon Musk and SpaceX Are Assisting Russian Strikes on Kyiv](https://klavdiia.pages.dev/docs/pirrong-rab-spacex-starshield-kyiv-2026-12-03.pdf)."
    Independent forensic brief (PDF, 6 pages), December 3, 2026.
 
 > [!NOTE]
-> **What the brief argues.** Economist Craig Pirrong and his co-author R.A.B. argue that SpaceX throttled the
+> Economist Craig Pirrong and his co-author R.A.B. argue that SpaceX throttled the
 > Pentagon-paid Starshield links on Ukraine's interceptor drones to 100 mph over the front line and the occupied
 > territories, so the drones could no longer catch the Russian jet drones that struck central Kyiv in daylight on
 > December 1-3, 2026. They also allege that SpaceX told the U.S. Senate in writing that there had been no limits
 > since October 23 while a cutoff was in force, and that Starlink makes about 1,135 collision-avoidance burns a
 > day, clearing Russian and Chinese satellites, but withheld one for a U.S.-licensed radar satellite serving
-> Ukraine. The brief says it is built on U.S. Senate, FCC and Space Force records; its claims are the authors'
-> own and have not been independently verified.
+> Ukraine. The brief says it is built on U.S. Senate, FCC and Space Force records.
+
+- Banco, Erin, and Gram Slattery. "[Exclusive: Order to limit Starshield for Ukraine came from inside White House,
+   sources say](https://www.reuters.com/world/europe/order-limit-starshield-ukraine-came-inside-white-house-sources-say-2026-10-15/)."
+   *Reuters*, October 15, 2026.
 
 ## Why: the background
 
