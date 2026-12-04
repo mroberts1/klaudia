@@ -37,6 +37,7 @@ img { max-width: 100%; display: block; }
 .prose { max-width: var(--text); }
 .prose h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 0.6em; }
 .prose h2 { margin-top: 2em; }
+.prose > h2:first-child { margin-top: 0; }
 .prose li { margin: 0.3em 0; }
 .btn {
 	display: inline-block; padding: 0.75em 1.4em; border-radius: 999px; font-weight: 600; text-decoration: none;
@@ -45,5 +46,5 @@ img { max-width: 100%; display: block; }
 .btn:hover { background: var(--yellow); color: var(--night); }
 .btn.solid { background: var(--yellow); color: var(--night); }
 .btn.solid:hover { background: #fff; border-color: #fff; }
-section { padding: 88px 0; }
+section { padding: 40px 0 88px; }
 section + section { border-top: 1px solid var(--line); }

@@ -117,8 +117,6 @@
 	.donate-band .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 	.donate-band p { margin: 0; font-size: 1.25rem; font-weight: 500; }
 	.donate-band .btn { background: var(--night); border-color: var(--night); color: var(--yellow); }
-	.updates { padding-top: 40px; }
-	.updates h2 { margin-top: 0; }
 	.two { display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px; align-items: center; }
 	.sheet img { border-radius: 6px; box-shadow: 0 20px 60px rgb(0 0 0 / 0.45); }
 	.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 48px; }
