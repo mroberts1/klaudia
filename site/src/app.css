@@ -24,6 +24,8 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 0.8em; }
 h2 .tag { display: block; font-size: 0.8rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--blue); margin-bottom: 0.6em; font-weight: 500; }
 blockquote { margin: 1.6em 0; padding: 0.2em 0 0.2em 1.2em; border-left: 3px solid var(--yellow); font-size: 1.25em; font-style: italic; color: #fff; }
 blockquote p { margin: 0; }
+.callout { margin: 0.6em 0 1.4em; padding: 0.9em 1.2em; background: var(--night-2); border: 1px solid var(--line); border-left: 4px solid var(--yellow); border-radius: 6px; font-size: 0.95em; line-height: 1.6; }
+.callout p { margin: 0; }
 code, pre { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 0.82em; }
 pre { background: var(--night-2); border: 1px solid var(--line); border-radius: 6px; padding: 1.1em 1.2em; white-space: pre-wrap; line-height: 1.55; }
 :not(pre) > code { background: var(--night-2); padding: 0.1em 0.35em; border-radius: 4px; }

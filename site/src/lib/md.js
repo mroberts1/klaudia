@@ -17,6 +17,9 @@ export function md(text) {
 	html = html.replace(/href="([^"#]+)(#[^"]*)?"/g, (m, url, hash = '') =>
 		LINKS[url] ? `href="${LINKS[url]}${LINKS[url].includes('#') ? '' : hash}"` : m
 	);
+	// GitHub's "> [!NOTE]" callout becomes a boxed aside, not a big italic quote
+	html = html.replace(/<blockquote>\s*<p>\[!(?:NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]\s*([\s\S]*?)<\/blockquote>/g,
+		'<aside class="callout"><p>$1</aside>');
 	// external links open in a new tab
 	return html.replace(/<a href="(https?:[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener"');
 }
