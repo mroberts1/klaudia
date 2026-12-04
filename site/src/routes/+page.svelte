@@ -105,6 +105,8 @@
 
 <style>
 	.hero { position: relative; min-height: min(92vh, 900px); display: flex; align-items: flex-end; overflow: hidden; }
+	/* under the 80% zoom, vh shrinks with it: keep the hero at the same share of the screen */
+	@media (min-width: 1024px) and (hover: hover) and (pointer: fine) { .hero { min-height: min(115vh, 1125px); } }
 	.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
 	.hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, var(--night) 4%, rgb(10 18 34 / 0.55) 40%, rgb(10 18 34 / 0.05) 75%); }
 	.hero-text { position: relative; z-index: 1; padding-bottom: 36px; width: 100%; }

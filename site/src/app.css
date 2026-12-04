@@ -12,6 +12,8 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+/* laptops and desktops: the whole site at 80% (#593), like the browser's own 80% zoom; phones and tablets unchanged */
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) { html { zoom: 0.8; } }
 body {
 	margin: 0; background: var(--night); color: var(--ink);
 	font: 400 17px/1.65 'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
