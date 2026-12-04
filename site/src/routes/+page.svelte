@@ -3,6 +3,7 @@
 	import { md, section, REPO } from '#lib/md.js';
 	import YouTube from '#lib/YouTube.svelte';
 
+	const updates = md(section(readme, 'Ukraine war updates'));
 	const background = md(section(readme, 'Why: the background'));
 	const keep = md((readme.split('### Keep her herself')[1] || '').split('\n## ')[0]);
 	const site = 'https://klavdiia.pages.dev';
@@ -39,6 +40,15 @@
 	<div class="wrap">
 		<p>Please donate to Ukraine via UNITED24, the official fundraising platform of Ukraine</p>
 		<a class="btn solid" href="https://u24.gov.ua/" target="_blank" rel="noopener">u24.gov.ua</a>
+	</div>
+</section>
+
+<section class="updates">
+	<div class="wrap">
+		<div class="prose">
+			<h2><span class="tag">Latest</span>Ukraine war updates</h2>
+			{@html updates}
+		</div>
 	</div>
 </section>
 

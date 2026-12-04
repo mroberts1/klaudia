@@ -22,6 +22,24 @@ A 3:59 music video. Her question runs through every chorus: *Is there life on Ma
 - How it was made: [making-of.md](making-of.md)
 - The lyric: [lyrics.md](lyrics.md)
 
+## Ukraine war updates
+
+- Banco, Erin, and Gram Slattery. "[Exclusive: Order to limit Starshield for Ukraine came from inside White House,
+   sources say](https://www.reuters.com/world/europe/order-limit-starshield-ukraine-came-inside-white-house-sources-say-2026-10-15/)."
+   *Reuters*, October 15, 2026.
+- Pirrong, Craig, and R.A.B. "[How Elon Musk and SpaceX Are Assisting Russian Strikes on Kyiv](https://klavdiia.pages.dev/docs/pirrong-rab-spacex-starshield-kyiv-2026-12-03.pdf)."
+   Independent forensic brief (PDF, 6 pages), December 3, 2026.
+
+> [!NOTE]
+> **What the brief argues.** Economist Craig Pirrong and his co-author R.A.B. argue that SpaceX throttled the
+> Pentagon-paid Starshield links on Ukraine's interceptor drones to 100 mph over the front line and the occupied
+> territories, so the drones could no longer catch the Russian jet drones that struck central Kyiv in daylight on
+> December 1-3, 2026. They also allege that SpaceX told the U.S. Senate in writing that there had been no limits
+> since October 23 while a cutoff was in force, and that Starlink makes about 1,135 collision-avoidance burns a
+> day, clearing Russian and Chinese satellites, but withheld one for a U.S.-licensed radar satellite serving
+> Ukraine. The brief says it is built on U.S. Senate, FCC and Space Force records; its claims are the authors'
+> own and have not been independently verified.
+
 ## Why: the background
 
 Starshield is SpaceX's military and intelligence counterpart to Starlink, the satellite network that has kept much of
@@ -48,36 +66,6 @@ military version is controlled by the U.S. military and the president; who order
 3. Kullab, Samya. "[What to know about Starshield and why its disruption rattled Ukraine's
    forces](https://apnews.com/article/starshield-starlink-spacex-ukraine-russia-war-c4e78116472c1808f077e078442dde76)."
    *Associated Press*, October 15, 2026.
-
-### Ukraine war updates
-
-4. Banco, Erin, and Gram Slattery. "[Exclusive: Order to limit Starshield for Ukraine came from inside White House,
-   sources say](https://www.reuters.com/world/europe/order-limit-starshield-ukraine-came-inside-white-house-sources-say-2026-10-15/)."
-   *Reuters*, October 15, 2026.
-5. Pirrong, Craig, and R.A.B. "[How Elon Musk and SpaceX Are Assisting Russian Strikes on Kyiv](https://klavdiia.pages.dev/docs/pirrong-rab-spacex-starshield-kyiv-2026-12-03.pdf)."
-   Independent forensic brief (PDF, 6 pages), December 3, 2026.
-
-> [!NOTE]
-> **What the brief argues.** Economist Craig Pirrong and his co-author R.A.B. argue that SpaceX throttled the
-> Pentagon-paid Starshield links on Ukraine's interceptor drones to 100 mph over the front line and the occupied
-> territories, so the drones could no longer catch the Russian jet drones that struck central Kyiv in daylight on
-> December 1-3, 2026. They also allege that SpaceX told the U.S. Senate in writing that there had been no limits
-> since October 23 while a cutoff was in force, and that Starlink makes about 1,135 collision-avoidance burns a
-> day, clearing Russian and Chinese satellites, but withheld one for a U.S.-licensed radar satellite serving
-> Ukraine. The brief says it is built on U.S. Senate, FCC and Space Force records; its claims are the authors'
-> own and have not been independently verified.
-
-6. Ivshina, Olga, and Yaroslava Kiryukhina. "[Russia's own figures show it has lost nearly 500,000 people in Ukraine
-   war](https://www.bbc.com/news/articles/cmx27g533zwyo)." *BBC News*, November 25, 2026.
-7. Mediazona Data Department. "[Leaked Rosstat data reveals 500,000 Russian war dead—and the data is genuine.
-   Accounting for the missing, today's toll stands at around 700,000](https://en.zona.media/article/2026/11/23/rosstat_leaked)."
-   *Mediazona*, November 23, 2026.
-8. "[At least 720,000 Russian soldiers killed in Ukraine by fall 2026, Meduza and Mediazona estimate in new analysis
-   that includes missing troops for the first time](https://meduza.io/en/news/2026/11/23/at-least-720-000-russian-soldiers-killed-in-ukraine-by-fall-2026-meduza-and-mediazona-estimate-in-new-analysis-that-includes-missing-troops-for-the-first-time)."
-   *Meduza*, November 23, 2026.
-9. United Nations Human Rights Office of the High Commissioner. "[Ukraine: Protection of Civilians in Armed Conflict,
-   September 2026 Update](https://ukraine.un.org/sites/default/files/2026-10/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28September%202026%29_ENG.pdf)."
-   *United Nations Ukraine*, October 2026.
 
 ## Make your own Klavdiia video
 
