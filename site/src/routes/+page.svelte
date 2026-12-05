@@ -38,8 +38,11 @@
 
 <section class="donate-band">
 	<div class="wrap">
-		<p>Please donate to Ukraine via UNITED24, the official fundraising platform of Ukraine</p>
-		<a class="btn solid" href="https://u24.gov.ua/sky-defense" target="_blank" rel="noopener">u24.gov.ua/sky-defense</a>
+		<div class="slogan">
+			<p class="big">Protect Ukrainian Skies</p>
+			<p>UNITED24 Sky Defense, on the official fundraising platform of Ukraine</p>
+		</div>
+		<a class="btn solid" href="https://u24.gov.ua/sky-defense" target="_blank" rel="noopener">Donate to Air Defenses</a>
 	</div>
 </section>
 
@@ -117,7 +120,8 @@
 	.meta { color: var(--muted); font-size: 0.95rem; margin: 18px 0 0; }
 	.donate-band { background: var(--yellow); color: var(--night); padding: 36px 0; }
 	.donate-band .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-	.donate-band p { margin: 0; font-size: 1.25rem; font-weight: 500; }
+	.donate-band p { margin: 0; font-size: 1.05rem; font-weight: 500; }
+	.donate-band .big { font-size: clamp(1.6rem, 3.4vw, 2.3rem); font-weight: 600; letter-spacing: 0.02em; line-height: 1.15; margin-bottom: 0.2em; }
 	.donate-band .btn { background: var(--night); border-color: var(--night); color: var(--yellow); }
 	.two { display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px; align-items: center; }
 	.sheet img { border-radius: 6px; box-shadow: 0 20px 60px rgb(0 0 0 / 0.45); }

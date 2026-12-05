@@ -21,7 +21,7 @@
 			<a class="gh" href={REPO} target="_blank" rel="noopener" aria-label="GitHub" title="Source on GitHub">
 				<svg viewBox="0 0 {gw} {gh}" aria-hidden="true"><path fill="currentColor" d={gpath} /></svg>
 			</a>
-			<a class="btn solid small" href="https://u24.gov.ua/sky-defense" target="_blank" rel="noopener">Donate</a>
+			<a class="btn solid small donate-btn" href="https://u24.gov.ua/sky-defense" target="_blank" rel="noopener"><span class="long">Donate to Air Defenses</span><span class="short">Donate</span></a>
 		</div>
 	</nav>
 </header>
@@ -31,13 +31,16 @@
 <footer>
 	<div class="wrap">
 		<p class="pages"><a href="/#watch">Watch</a> · <a href="/making-of">Making-of</a> · <a href="/prompts">Prompts</a> · <a href="/lyrics">Lyrics</a> · <a href={REPO} target="_blank" rel="noopener">GitHub</a></p>
-		<p class="donate">Please donate to Ukraine via UNITED24: <a href="https://u24.gov.ua/sky-defense" target="_blank" rel="noopener">https://u24.gov.ua/sky-defense</a></p>
+		<p class="donate">Protect Ukrainian Skies. <a href="https://u24.gov.ua/sky-defense" target="_blank" rel="noopener">Donate to Air Defenses</a> via UNITED24 Sky Defense.</p>
 		<p>Production by Claude Opus 5.5 (Anthropic) through the Claudia Grok Bot · Klavdiia is based on Claudia, an open character by <a href="https://www.youtube.com/@anabology" target="_blank" rel="noopener">@anabology</a> (<a href="https://claudia.gallery" target="_blank" rel="noopener">claudia.gallery</a>)</p>
 		<p>Made with AI: Seedance, Higgsfield, Suno, GPT Image, Grok Imagine; colour and titles in code. Sheet, text and prompts under the <a href="{REPO}/blob/main/LICENSE" target="_blank" rel="noopener">MIT licence</a> · <a href={REPO} target="_blank" rel="noopener">Source on GitHub</a></p>
 	</div>
 </footer>
 
 <style>
+	.donate-btn { white-space: nowrap; }
+	.donate-btn .short { display: none; }
+	@media (max-width: 640px) { .donate-btn .long { display: none; } .donate-btn .short { display: inline; } }
 	header { position: sticky; top: 0; z-index: 10; background: rgb(10 18 34 / 0.86); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 	nav { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
 	.brand { font-weight: 600; letter-spacing: 0.32em; color: var(--yellow); text-decoration: none; font-size: 1.05rem; }
