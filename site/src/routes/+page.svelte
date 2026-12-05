@@ -40,7 +40,7 @@
 	<div class="wrap">
 		<div class="slogan">
 			<p class="big">Protect Ukrainian Skies</p>
-			<p>UNITED24 Sky Defense, on the official fundraising platform of Ukraine</p>
+			<p>UNITED24 Sky Defence: Protect Ukrainian Skies</p>
 		</div>
 		<a class="btn solid" href="https://u24.gov.ua/sky-defense" target="_blank" rel="noopener">Donate to Air Defenses</a>
 	</div>
