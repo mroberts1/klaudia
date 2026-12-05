@@ -17,7 +17,7 @@ to an image or video model, the prompts STARSHIELD was made with, and the story 
 A 3:59 music video. Her question runs through every chorus: *Is there life on Mars, Elon?*
 
 - Watch: [YouTube](https://youtu.be/y4nCL5Ze80E)
-- Donate to Air Defenses: [UNITED24 Sky Defence: Protect Ukrainian Skies](https://u24.gov.ua/sky-defense)
+- Donate to Air Defenses: [UNITED24 Sky Defense: Protect Ukrainian Skies](https://u24.gov.ua/sky-defense)
 - Subtitles: Ukrainian, burned into the picture; Chinese (Simplified) as a YouTube track (CC)
 - How it was made: [making-of.md](making-of.md)
 - The lyric: [lyrics.md](lyrics.md)
