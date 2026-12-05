@@ -120,7 +120,9 @@
 	.donate-band { background: var(--yellow); color: var(--night); padding: 36px 0; }
 	.donate-band .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 	.donate-band p { margin: 0; font-size: 1.05rem; font-weight: 500; }
-	.donate-band .big { font-size: clamp(1.6rem, 3.4vw, 2.3rem); font-weight: 600; letter-spacing: 0.02em; line-height: 1.15; }
+	.donate-band .big { font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 600; letter-spacing: 0.02em; line-height: 1.15; }
+	.donate-band .slogan { flex: 1 1 420px; }
+	.donate-band .btn { flex-shrink: 0; }
 	.donate-band .btn { background: var(--night); border-color: var(--night); color: var(--yellow); }
 	.two { display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px; align-items: center; }
 	.sheet img { border-radius: 6px; box-shadow: 0 20px 60px rgb(0 0 0 / 0.45); }
