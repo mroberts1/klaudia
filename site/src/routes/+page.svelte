@@ -39,7 +39,7 @@
 <section class="donate-band">
 	<div class="wrap">
 		<p>Please donate to Ukraine via UNITED24, the official fundraising platform of Ukraine</p>
-		<a class="btn solid" href="https://u24.gov.ua/" target="_blank" rel="noopener">u24.gov.ua</a>
+		<a class="btn solid" href="https://u24.gov.ua/sky-defense" target="_blank" rel="noopener">u24.gov.ua/sky-defense</a>
 	</div>
 </section>
 
